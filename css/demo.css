@@ -1,0 +1,33 @@
+/* DEMO ONLY: the red / colour switch. Remove before launch. */
+.demo {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px;
+  border: 1px solid #55534e;
+  border-radius: 999px;
+  background: #0a0a0a;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+}
+.demo span { padding: 0 8px 0 14px; }
+.demo button {
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+.demo button[aria-pressed="true"] { background: #ffffff; color: #0a0a0a; }
+@media (max-width: 1060px) {
+  .demo { right: 10px; bottom: 10px; padding: 4px; }
+  .demo span { display: none; }
+}

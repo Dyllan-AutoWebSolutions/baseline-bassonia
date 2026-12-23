@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://baselinefc.co.za/sitemap.xml
